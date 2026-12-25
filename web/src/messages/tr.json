@@ -10,6 +10,8 @@
     "members": "Üyeler",
     "signIn": "Oturum açma",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap",
     "loading": "Yükleniyor",
     "reading": "Falco'nun sunucularınızda gördükleri okunuyor."
@@ -311,6 +313,14 @@
     "signin": {
       "title": "Oturum açma",
       "description": "Kişilerin oturum açabileceği kimlik sağlayıcıları, örneğin OpenAsy Identity, Keycloak veya Microsoft Entra ID, ve hangi gruplarının hangi rolü verdiği."
+    },
+    "audit-log": {
+      "title": "Denetim kaydı",
+      "description": "Kim ne yaptı ve ne reddedildi."
+    },
+    "backups": {
+      "title": "Yedekler",
+      "description": "Bu ürünün veritabanı kopyaları ve geri yükleme."
     },
     "tokens": {
       "title": "API anahtarları",

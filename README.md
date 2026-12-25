@@ -94,6 +94,8 @@ enrolment token and start runtime-agent with it next to Falco on each host; Setu
 | `RUNTIME_RETENTION_DAYS` | `30` | Events older than this are deleted; closed detections and reviewed changes after a year |
 | `RUNTIME_SIEM_URL`, `RUNTIME_SIEM_TOKEN` | | Send new detections and file changes to SIEM |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `RUNTIME_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `RUNTIME_DB` | `/data/runtime.db` | SQLite file (WAL), on the `/data` volume |
 | `RUNTIME_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |
